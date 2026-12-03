@@ -205,7 +205,7 @@ class MainActivity : AppCompatActivity() {
                             val pixels = IntArray(source.width * source.height)
                             source.getPixels(pixels, 0, source.width, 0, 0, source.width, source.height)
                             val maskValues = FloatArray(mw * mh)
-                            maskBuffer.get(maskValues)
+                            maskBuffer.asFloatBuffer().get(maskValues)
                             val radius = 10
                             val blurred = boxBlur(pixels, source.width, source.height, radius)
                             for (y in 0 until source.height) {
