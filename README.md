@@ -39,3 +39,5 @@ The initial target for hands-on testing is Samsung Galaxy A53 on Android 16. Cam
 
 ## Privacy
 The MVP requests camera permission only. It does not include analytics, advertising, account sign-in, or network upload code.
+
+Build fix: portrait segmentation mask buffer parsing corrected.
